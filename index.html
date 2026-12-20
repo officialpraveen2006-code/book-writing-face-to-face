@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>अपने विचारों को प्रोफेशनल किताबों में बदलें | Book Writing</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Devanagari for crisp Hindi & Playfair Display for luxury accents -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        hindi: ['"Noto Sans Devanagari"', 'system-ui', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        royal: {
+                            950: '#060d1c',
+                            900: '#081226',
+                            850: '#0b1936',
+                            800: '#102247',
+                        },
+                        gold: {
+                            200: '#f9e39b',
+                            300: '#f5c842',
+                            400: '#d4af37',
+                            500: '#b8860b',
+                            600: '#996f00',
+                        },
+                        cream: {
+                            DEFAULT: '#fdf8ec',
+                            dark: '#f3e8d0',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Royal navy radial gradient background matching the poster */
+        body {
+            background: radial-gradient(circle at 50% 0%, #0b1936 0%, #060d1c 60%, #040914 100%);
+            background-attachment: fixed;
+        }
+        /* Subtle animated glow for Telegram CTA */
+        @keyframes tg-glow {
+            0%, 100% {
+                box-shadow: 0 4px 20px rgba(34, 158, 217, 0.35);
+            }
+            50% {
+                box-shadow: 0 6px 28px rgba(34, 158, 217, 0.65);
+            }
+        }
+        .btn-tg {
+            background: linear-gradient(135deg, #28a8e8 0%, #1786be 100%);
+            animation: tg-glow 2.5s infinite;
+        }
+        .btn-tg:hover {
+            background: linear-gradient(135deg, #32b4f5 0%, #1d96d3 100%);
+        }
+        /* Gold shimmer border accent */
+        .gold-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent 0%, #d4af37 50%, transparent 100%);
+        }
+        /* Subtle card hover lift */
+        .plan-card {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .plan-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 28px rgba(212, 175, 55, 0.22);
+        }
+    </style>
+</head>
+<body class="font-hindi text-white antialiased min-h-screen flex flex-col selection:bg-gold-300 selection:text-royal-950">
+
+    <!-- Main Page Wrapper -->
+    <div class="w-full max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-28 sm:pb-12">
+
+        <!-- 1. TOP HERO SECTION -->
+        <header class="relative text-center flex flex-col items-center pt-2 pb-8 sm:pb-10">
+            
+            <!-- Subtle Women-Only Gold Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-400/15 border border-gold-300/40 text-gold-200 text-xs sm:text-sm font-semibold tracking-wide mb-5 shadow-md">
+                <span>✨ केवल महिलाओं के लिए (Only for Women)</span>
+            </div>
+
+            <!-- Laurel Wreath / Open Book & Quill SVG Icon -->
+            <div class="mb-4 relative">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 100" class="w-24 h-16 sm:w-28 sm:h-20 drop-shadow-[0_0_12px_rgba(245,200,66,0.35)]" aria-label="Book Writing Emblem">
+                    <defs>
+                        <linearGradient id="goldLogo" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#f9e39b"/>
+                            <stop offset="50%" stop-color="#f5c842"/>
+                            <stop offset="100%" stop-color="#b8860b"/>
+                        </linearGradient>
+                    </defs>
+                    <!-- Left Laurel Branch -->
+                    <path d="M35 82 C16 68, 12 42, 26 22" fill="none" stroke="url(#goldLogo)" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M22 66 C16 64, 15 58, 22 58 M19 52 C12 49, 12 43, 19 44 M20 38 C14 34, 16 28, 22 30" fill="none" stroke="url(#goldLogo)" stroke-width="2" stroke-linecap="round"/>
+                    <!-- Right Laurel Branch -->
+                    <path d="M105 82 C124 68, 128 42, 114 22" fill="none" stroke="url(#goldLogo)" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M118 66 C124 64, 125 58, 118 58 M121 52 C128 49, 128 43, 121 44 M120 38 C126 34, 124 28, 118 30" fill="none" stroke="url(#goldLogo)" stroke-width="2" stroke-linecap="round"/>
+                    <!-- Top Star -->
+                    <polygon points="70,8 73,16 81,16 74.5,21 77,29 70,24 63,29 65.5,21 59,16 67,16" fill="url(#goldLogo)"/>
+                    <!-- Open Book -->
+                    <path d="M38 46 C50 40, 62 42, 70 49 L70 78 C62 72, 50 70, 38 75 Z" fill="none" stroke="url(#goldLogo)" stroke-width="2.8" stroke-linejoin="round"/>
+                    <path d="M102 46 C90 40, 78 42, 70 49 L70 78 C78 72, 90 70, 102 75 Z" fill="none" stroke="url(#goldLogo)" stroke-width="2.8" stroke-linejoin="round"/>
+                    <!-- Quill Feather -->
+                    <path d="M68 62 C78 46, 92 32, 104 28 C96 42, 86 52, 74 60 L66 68 Z" fill="url(#goldLogo)"/>
+                    <path d="M66 68 C74 58, 84 44, 98 32" fill="none" stroke="#060d1c" stroke-width="1.4" stroke-linecap="round"/>
+                </svg>
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight tracking-tight max-w-2xl mb-4">
+                अपने विचारों को <span class="text-gold-300 drop-shadow-sm">प्रोफेशनल किताबों</span> में बदलें
+            </h1>
+
+            <!-- Decorative Gold Divider -->
+            <div class="w-40 gold-divider mb-4"></div>
+
+            <!-- Subheadline -->
+            <p class="text-slate-200 text-sm sm:text-lg max-w-xl leading-relaxed mb-6 font-medium">
+                प्रोफेशनल लेखन के विशेषज्ञों द्वारा हर कदम मार्गदर्शन व सपोर्ट और एक शानदार सफर!
+            </p>
+
+            <!-- Journey Mini-Card / Pill Strip -->
+            <div class="w-full max-w-2xl bg-royal-850/90 border border-gold-400/35 rounded-2xl px-3 py-2.5 sm:px-5 sm:py-3 mb-7 shadow-lg">
+                <div class="flex flex-wrap items-center justify-center gap-x-2 gap-y-1.5 text-[11px] sm:text-xs font-bold tracking-wider uppercase text-gold-200">
+                    <span class="px-2.5 py-1 rounded-lg bg-royal-950 border border-gold-400/30">IDEA</span>
+                    <span class="text-gold-400">→</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-royal-950 border border-gold-400/30">WRITING</span>
+                    <span class="text-gold-400">→</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-royal-950 border border-gold-400/30">EDITING</span>
+                    <span class="text-gold-400">→</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-royal-950 border border-gold-400/30">PUBLISHING</span>
+                    <span class="text-gold-400">→</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-gold-400 text-royal-950">SUCCESS</span>
+                </div>
+            </div>
+
+            <!-- Primary Prominent Telegram CTA Button -->
+            <a href="https://t.me/+-8Yo10j3UdBmNzE1"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn-tg w-full sm:w-auto inline-flex items-center justify-center gap-3 text-white font-bold text-base sm:text-lg py-3.5 px-8 rounded-2xl transition-transform duration-200 active:scale-95">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 shrink-0">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                <span>Telegram चैनल से जुड़ें</span>
+            </a>
+        </header>
+
+        <!-- 2. FOUR PRICING PLAN CARDS (2x2 Grid on Desktop & Tablet, Neat Stack/2-col on Mobile) -->
+        <section class="mb-10 sm:mb-12" aria-label="Book Writing Plans">
+            <div class="text-center mb-6">
+                <h2 class="text-xl sm:text-2xl font-bold text-gold-300">हमारे प्रोफेशनल पैकेज</h2>
+                <p class="text-slate-300 text-xs sm:text-sm mt-1">अपनी ज़रूरत के अनुसार सही प्लान चुनें और आज ही शुरुआत करें</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+                
+                <!-- Card 1 -->
+                <div class="plan-card relative bg-cream text-royal-950 rounded-2xl border-2 border-gold-400 p-5 pt-9 shadow-xl flex flex-col items-center text-center">
+                    <!-- Floating Top Icon -->
+                    <div class="absolute -top-6 w-12 h-12 rounded-full bg-royal-950 border-2 border-gold-400 flex items-center justify-center shadow-md">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#f5c842" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                    </div>
+                    <!-- Title Pill -->
+                    <div class="w-full bg-royal-950 text-white font-bold text-sm sm:text-base py-2.5 px-3 rounded-xl mb-3">
+                        1. बेस्ट सेलर प्रोफेशनल
+                    </div>
+                    <!-- Price -->
+                    <div class="text-3xl sm:text-4xl font-extrabold text-amber-700 mb-4 tracking-tight">
+                        ₹25,000
+                    </div>
+                    <!-- Features -->
+                    <ul class="w-full space-y-2.5 text-left text-sm sm:text-base font-medium text-royal-900 mb-5 px-2">
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-5 h-5 rounded-full bg-royal-950 text-gold-300 flex items-center justify-center text-xs shrink-0">✔</span>
+                            <span>समय: <strong>6 दिन</strong></span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-5 h-5 rounded-full bg-royal-950 text-gold-300 flex items-center justify-center text-xs shrink-0">✔</span>
+                            <span>लेख शब्द: <strong>60</strong></span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-5 h-5 rounded-full bg-royal-950 text-gold-300 flex items-center justify-center text-xs shrink-0">✔</span>
+                            <span>मार्केटिंग सपोर्ट: <strong>₹299</strong></span>
+                        </li>
+                    </ul>
+                    <!-- Card Button -->
+                    <a href="https://t.me/+-8Yo10j3UdBmNzE1"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="mt-auto w-full bg-royal-950 hover:bg-royal-800 text-gold-300 font-bold text-sm py-2.5 px-4 rounded-xl border border-gold-400/50 transition-colors flex items-center justify-center gap-2">
+                        <span>Telegram पर बुक करें</span>
+                        <span>→</span>
+                    </a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="plan-card relative bg-cream text-royal-950 rounded-2xl border-2 border-gold-400 p-5 pt-9 shadow-xl flex flex-col items-center text-center mt-4 sm:mt-0">
+                    <!-- Floating Top Icon -->
+                    <div class="absolute -top-6 w-12 h-12 rounded-full bg-royal-950 border-2 border-gold-400 flex items-center justify-center shadow-md">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#f5c842" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        </svg>
+                    </div>
+                    <!-- Title Pill -->
+                    <div class="w-full bg-royal-950 text-white font-bold text-sm sm:text-base py-2.5 px-3 rounded-xl mb-3">
+                        2. सुपरहिट स्पेशल प्रोफेशनल
+                    </div>
+                    <!-- Price -->
+                    <div class="text-3xl sm:text-4xl font-extrabold text-amber-700 mb-4 tracking-tight">
+                        ₹30,000
+                    </div>
+                    <!-- Features -->
+                    <ul class="w-full space-y-2.5 text-left text-sm sm:text-base font-medium text-royal-900 mb-5 px-2">
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-5 h-5 rounded-full bg-royal-950 text-gold-300 flex items-center justify-center text-xs shrink-0">✔</span>
+                            <span>समय: <strong>10 दिन</strong></span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-5 h-5 rounded-full bg-royal-950 text-gold-300 flex items-center justify-center text-xs shrink-0">✔</span>
+                            <span>लेख शब्द: <strong>100</strong></span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-5 h-5 rounded-full bg-royal-950 text-gold-300 flex items-center justify-center text-xs shrink-0">✔</span>
+                            <span>मार्केटिंग सपोर्ट: <strong>₹499</strong></span>
+                        </li>
+                    </ul>
+                    <!-- Card Button -->
+                    <a href="https://t.me/+-8Yo10j3UdBmNzE1"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="mt-auto w-full bg-royal-950 hover:bg-royal-800 text-gold-300 font-bold text-sm py-2.5 px-4 rounded-xl border border-gold-400/50 transition-colors flex items-center justify-center gap-2">
+                        <span>Telegram पर बुक करें</span>
+                        <span>→</span>
+                    </a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="plan-card relative bg-cream text-royal-950 rounded-2xl border-2 border-gold-400 p-5 pt-9 shadow-xl flex flex-col items-center text-center mt-4 sm:mt-2">
+                    <!-- Floating Top Icon -->
+                    <div class="absolute -top-6 w-12 h-12 rounded-full bg-royal-950 border-2 border-gold-400 flex items-center justify-center shadow-md">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#f5c842" class="w-6 h-6">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                    </div>
+                    <!-- Title Pill -->
+                    <div class="w-full bg-royal-950 text-white font-bold text-sm sm:text-base py-2.5 px-3 rounded-xl mb-3">
+                        3. प्रीमियम प्रोफेशनल
+                    </div>
+                    <!-- Price -->
+                    <div class="text-3xl sm:text-4xl font-extrabold text-amber-700 mb-4 tracking-tight">
+                        ₹35,000
+                    </div>
+                    <!-- Features -->
+                    <ul class="w-full space-y-2.5 text-left text-sm sm:text-base font-medium text-royal-900 mb-5 px-2">
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-5 h-5 rounded-full bg-royal-950 text-gold-300 flex items-center justify-center text-xs shrink-0">✔</span>
+                            <span>समय: <strong>15 दिन</strong></span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-5 h-5 rounded-full bg-royal-950 text-gold-300 flex items-center justify-center text-xs shrink-0">✔</span>
+                            <span>लेख शब्द: <strong>120</strong></span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-5 h-5 rounded-full bg-royal-950 text-gold-300 flex items-center justify-center text-xs shrink-0">✔</span>
+                            <span>मार्केटिंग सपोर्ट: <strong>₹799</strong></span>
+                        </li>
+                    </ul>
+                    <!-- Card Button -->
+                    <a href="https://t.me/+-8Yo10j3UdBmNzE1"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="mt-auto w-full bg-royal-950 hover:bg-royal-800 text-gold-300 font-bold text-sm py-2.5 px-4 rounded-xl border border-gold-400/50 transition-colors flex items-center justify-center gap-2">
+                        <span>Telegram पर बुक करें</span>
+                        <span>→</span>
+                    </a>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="plan-card relative bg-cream text-royal-950 rounded-2xl border-2 border-gold-300 p-5 pt-9 shadow-xl flex flex-col items-center text-center mt-4 sm:mt-2 ring-2 ring-gold-400/30">
+                    <!-- Floating Top Icon -->
+                    <div class="absolute -top-6 w-12 h-12 rounded-full bg-royal-950 border-2 border-gold-300 flex items-center justify-center shadow-md">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#f5c842" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+                            <line x1="18" y1="20" x2="18" y2="10"></line>
+                            <line x1="12" y1="20" x2="12" y2="4"></line>
+                            <line x1="6" y1="20" x2="6" y2="14"></line>
+                        </svg>
+                    </div>
+                    <!-- Title Pill -->
+                    <div class="w-full bg-royal-950 text-gold-200 font-bold text-sm sm:text-base py-2.5 px-3 rounded-xl mb-3 border border-gold-400/40">
+                        4. गोल्डन प्रोफेशनल
+                    </div>
+                    <!-- Price -->
+                    <div class="text-3xl sm:text-4xl font-extrabold text-amber-700 mb-4 tracking-tight">
+                        ₹40,000
+                    </div>
+                    <!-- Features -->
+                    <ul class="w-full space-y-2.5 text-left text-sm sm:text-base font-medium text-royal-900 mb-5 px-2">
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-5 h-5 rounded-full bg-royal-950 text-gold-300 flex items-center justify-center text-xs shrink-0">✔</span>
+                            <span>समय: <strong>30 दिन</strong></span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-5 h-5 rounded-full bg-royal-950 text-gold-300 flex items-center justify-center text-xs shrink-0">✔</span>
+                            <span>लेख शब्द: <strong>200</strong></span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-5 h-5 rounded-full bg-royal-950 text-gold-300 flex items-center justify-center text-xs shrink-0">✔</span>
+                            <span>मार्केटिंग सपोर्ट: <strong>₹999</strong></span>
+                        </li>
+                    </ul>
+                    <!-- Card Button -->
+                    <a href="https://t.me/+-8Yo10j3UdBmNzE1"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="mt-auto w-full bg-royal-950 hover:bg-royal-800 text-gold-300 font-bold text-sm py-2.5 px-4 rounded-xl border border-gold-400/50 transition-colors flex items-center justify-center gap-2">
+                        <span>Telegram पर बुक करें</span>
+                        <span>→</span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. TRUST & FEATURE STRIP + "ONLY FOR WOMEN" BADGE CARD -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-5 items-center bg-royal-850/80 border border-gold-400/35 rounded-3xl p-5 sm:p-7 mb-8 shadow-xl">
+            
+            <!-- Highlighted "ONLY FOR WOMEN" Badge Card -->
+            <div class="flex items-center gap-4 bg-white text-royal-950 rounded-2xl p-4 sm:p-5 border-2 border-gold-400 shadow-lg">
+                <!-- Notepad & Pen SVG Icon inside Royal Gold Circle -->
+                <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-royal-950 border-2 border-gold-400 flex items-center justify-center shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" class="w-10 h-10 sm:w-12 sm:h-12" aria-label="Notepad and Pen">
+                        <rect x="14" y="10" width="30" height="42" rx="4" fill="#fdf8ec" stroke="#d4af37" stroke-width="2.5"/>
+                        <line x1="20" y1="20" x2="36" y2="20" stroke="#060d1c" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="20" y1="28" x2="34" y2="28" stroke="#060d1c" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="20" y1="36" x2="30" y2="36" stroke="#060d1c" stroke-width="2.5" stroke-linecap="round"/>
+                        <!-- Gold Pen -->
+                        <path d="M36 42 L50 18 L55 21 L41 45 L34 48 Z" fill="#f5c842" stroke="#060d1c" stroke-width="1.8" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="block text-xs font-bold uppercase tracking-wider text-amber-700 mb-0.5">विशेष मंच</span>
+                    <h3 class="text-xl sm:text-2xl font-extrabold tracking-tight text-royal-950">ONLY FOR WOMEN</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 font-medium">केवल महिला लेखिकाओं के लिए सुरक्षित व समर्पित समुदाय</p>
+                </div>
+            </div>
+
+            <!-- 3 Trust Highlights -->
+            <div class="space-y-3.5 sm:pl-2">
+                <div class="flex items-center gap-3.5 pb-3 border-b border-gold-400/20">
+                    <div class="w-10 h-10 rounded-xl bg-royal-950 border border-gold-400/40 flex items-center justify-center shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#f5c842" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            <path d="m9 12 2 2 4-4"></path>
+                        </svg>
+                    </div>
+                    <span class="text-base sm:text-lg font-semibold text-white">गारंटी के साथ प्रकाशन</span>
+                </div>
+
+                <div class="flex items-center gap-3.5 pb-3 border-b border-gold-400/20">
+                    <div class="w-10 h-10 rounded-xl bg-royal-950 border border-gold-400/40 flex items-center justify-center shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#f5c842" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <span class="text-base sm:text-lg font-semibold text-white">पूर्ण प्रोफेशनल सपोर्ट</span>
+                </div>
+
+                <div class="flex items-center gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-royal-950 border border-gold-400/40 flex items-center justify-center shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#f5c842" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                            <circle cx="12" cy="8" r="7"></circle>
+                            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                        </svg>
+                    </div>
+                    <span class="text-base sm:text-lg font-semibold text-white">अपना मिशन बनाइए विरासत</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. BOTTOM STATS BAR -->
+        <section class="grid grid-cols-2 sm:grid-cols-4 gap-4 bg-royal-950/90 border-y border-gold-400/40 rounded-2xl py-5 px-4 mb-10 text-center">
+            <div class="flex flex-col items-center">
+                <div class="text-gold-300 font-extrabold text-2xl sm:text-3xl leading-none mb-1">1000+</div>
+                <div class="text-slate-300 text-xs sm:text-sm font-medium">लेखक प्रकाशित</div>
+            </div>
+            <div class="flex flex-col items-center">
+                <div class="text-gold-300 font-extrabold text-2xl sm:text-3xl leading-none mb-1">34+</div>
+                <div class="text-slate-300 text-xs sm:text-sm font-medium">देशों में सपोर्ट</div>
+            </div>
+            <div class="flex flex-col items-center">
+                <div class="text-gold-300 font-extrabold text-2xl sm:text-3xl leading-none mb-1">5000+</div>
+                <div class="text-slate-300 text-xs sm:text-sm font-medium">खुश लेखक</div>
+            </div>
+            <div class="flex flex-col items-center">
+                <div class="text-gold-300 font-extrabold text-2xl sm:text-3xl leading-none mb-1">4.9/5</div>
+                <div class="text-slate-300 text-xs sm:text-sm font-medium">लेखक रेटिंग</div>
+            </div>
+        </section>
+
+        <!-- 5. FINAL FOOTER CTA -->
+        <footer class="text-center pb-4">
+            <p class="text-gold-200 font-semibold text-sm sm:text-base tracking-wide mb-4">
+                अपनी किताब • अपनी पहचान • अपनी विरासत
+            </p>
+            <a href="https://t.me/+-8Yo10j3UdBmNzE1"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn-tg inline-flex items-center justify-center gap-3 text-white font-bold text-base py-3.5 px-8 rounded-2xl transition-transform duration-200 active:scale-95">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 shrink-0">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                <span>Telegram चैनल से जुड़ें</span>
+            </a>
+        </footer>
+
+    </div>
+
+    <!-- Mobile Sticky Bottom CTA Bar -->
+    <div class="fixed bottom-0 inset-x-0 sm:hidden bg-royal-950/95 backdrop-blur-md border-t border-gold-400/40 px-4 py-3 z-50">
+        <a href="https://t.me/+-8Yo10j3UdBmNzE1"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn-tg w-full inline-flex items-center justify-center gap-2.5 text-white font-bold text-base py-3 px-6 rounded-xl">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 shrink-0">
+                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+            <span>Telegram चैनल से जुड़ें</span>
+        </a>
+    </div>
+
+</body>
+</html>
